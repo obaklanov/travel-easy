@@ -1,39 +1,39 @@
 {
   "mexico": {
     "status": "unchanged",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-08"
   },
   "japan": {
     "status": "unchanged",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-08"
   },
   "portugal": {
     "status": "unchanged",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-08"
   },
   "italy": {
     "status": "unchanged",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-08"
   },
   "argentina": {
     "status": "unchanged",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-08"
   },
   "thailand": {
     "status": "unchanged",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-08"
   },
   "egypt": {
     "status": "unchanged",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-08"
   },
   "new-zealand": {
     "status": "unchanged",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-08"
   },
   "united-states": {
     "status": "unchanged",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-08"
   },
   "vietnam": {
     "status": "review_required",
@@ -43,23 +43,23 @@
   },
   "colombia": {
     "status": "unchanged",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-08"
   },
   "morocco": {
     "status": "unchanged",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-08"
   },
   "spain": {
     "status": "unchanged",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-08"
   },
   "greece": {
     "status": "unchanged",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-08"
   },
   "costa-rica": {
     "status": "unchanged",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-08"
   },
   "indonesia": {
     "status": "review_required",
@@ -69,27 +69,27 @@
   },
   "france": {
     "status": "unchanged",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-08"
   },
   "united-kingdom": {
     "status": "unchanged",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-08"
   },
   "turkey": {
     "status": "unchanged",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-08"
   },
   "peru": {
     "status": "unchanged",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-08"
   },
   "brazil": {
     "status": "unchanged",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-08"
   },
   "south-africa": {
     "status": "unchanged",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-08"
   },
   "south-korea": {
     "status": "review_required",
@@ -99,6 +99,6 @@
   },
   "australia": {
     "status": "unchanged",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-08"
   }
 }
